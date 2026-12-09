@@ -1,20 +1,20 @@
 {
-  "name": "episodial",
-  "package": "episodial",
-  "version": "1.0.0",
-  "title": "مكتبة episodial — مكتبة episodial للغة APL للغة APL",
-  "description": "مكتبة episodial للغة APL. كلمات عربية للغة APL تلف حزمة episodial.",
-  "entry": "episodial_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "episodial"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "episodial"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-episodial"
+ "name": "episodial",
+ "package": "episodial",
+ "version": "1.0.0",
+ "title": "مكتبة episodial للغة APL",
+ "description": "مكتبة episodial للغة APL. كلمات عربية للغة APL تلف حزمة episodial.",
+ "entry": "episodial_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "episodial"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "episodial"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-episodial"
 }
